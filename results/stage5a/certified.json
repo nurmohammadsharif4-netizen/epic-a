@@ -1,0 +1,26 @@
+{
+ "0.01_D30": {
+  "eta": 0.0025,
+  "robust_lam0": 0.0075,
+  "reset_factor": 0.8,
+  "passed": true
+ },
+ "0.01_C300": {
+  "eta": 0.0025,
+  "robust_lam0": 0.01,
+  "reset_factor": 0.8,
+  "passed": true
+ },
+ "0.1_D30": {
+  "eta": 0.025,
+  "robust_lam0": 0.1,
+  "reset_factor": 0.5,
+  "passed": true
+ },
+ "0.1_C300": {
+  "eta": 0.025,
+  "robust_lam0": 0.1,
+  "reset_factor": 0.5,
+  "passed": true
+ }
+}

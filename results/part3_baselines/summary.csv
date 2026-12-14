@@ -1,0 +1,29 @@
+grid,target,policy,worst group BLER,meets target,goodput,DM-RS symbols
+D30,0.1,OLLA-dmrs3,0.1702,False,11.06,4.0
+D30,0.1,OLLA-speed-rule,0.1875,False,12.13,2.5
+D30,0.1,SALAD-dmrs3,0.1033,False,10.84,4.0
+D30,0.1,SALAD + speed-rule DM-RS,0.1127,False,11.95,2.5
+D30,0.1,Joint Thompson sampling,0.0814,True,13.39,2.06
+D30,0.1,SALAD + speed-rule DM-RS (tuned),0.0698,True,12.2,2.5
+D30,0.1,EPIC-A (certified),0.0558,True,13.66,2.1
+D30,0.01,OLLA-dmrs3,0.1004,False,11.01,4.0
+D30,0.01,OLLA-speed-rule,0.118,False,12.09,2.5
+D30,0.01,SALAD-dmrs3,0.0788,False,10.55,4.0
+D30,0.01,SALAD + speed-rule DM-RS,0.0884,False,11.61,2.5
+D30,0.01,Joint Thompson sampling,0.0456,False,12.92,1.98
+D30,0.01,SALAD + speed-rule DM-RS (tuned),0.0436,False,11.89,2.5
+D30,0.01,EPIC-A (certified),0.0089,True,13.03,2.0
+C300,0.1,OLLA-dmrs3,0.1757,False,10.39,4.0
+C300,0.1,OLLA-speed-rule,0.1881,False,11.71,2.5
+C300,0.1,SALAD-dmrs3,0.1233,False,10.15,4.0
+C300,0.1,SALAD + speed-rule DM-RS,0.1307,False,11.45,2.5
+C300,0.1,Joint Thompson sampling,0.0888,True,12.77,1.98
+C300,0.1,SALAD + speed-rule DM-RS (tuned),0.0922,True,11.77,2.5
+C300,0.1,EPIC-A (certified),0.0682,True,12.93,2.02
+C300,0.01,OLLA-dmrs3,0.1016,False,10.38,4.0
+C300,0.01,OLLA-speed-rule,0.1142,False,11.68,2.5
+C300,0.01,SALAD-dmrs3,0.0877,False,9.79,4.0
+C300,0.01,SALAD + speed-rule DM-RS,0.096,False,11.07,2.5
+C300,0.01,Joint Thompson sampling,0.0432,False,12.26,2.04
+C300,0.01,SALAD + speed-rule DM-RS (tuned),0.0501,False,11.53,2.5
+C300,0.01,EPIC-A (certified),0.0082,True,12.39,2.06
