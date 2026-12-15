@@ -1,0 +1,34 @@
+{
+ "0.01_D30": {
+  "eta": 0.0025,
+  "robust_lam0": 0.0075,
+  "reset_factor": 0.8,
+  "passed": true,
+  "bound": 0.00939402174477142,
+  "same_as_stage5a": true
+ },
+ "0.1_D30": {
+  "eta": 0.025,
+  "robust_lam0": 0.1,
+  "reset_factor": 0.5,
+  "passed": true,
+  "bound": 0.056929472300243096,
+  "same_as_stage5a": true
+ },
+ "0.01_C300": {
+  "eta": 0.0025,
+  "robust_lam0": 0.01,
+  "reset_factor": 0.8,
+  "passed": true,
+  "bound": 0.00856337783690261,
+  "same_as_stage5a": true
+ },
+ "0.1_C300": {
+  "eta": 0.025,
+  "robust_lam0": 0.1,
+  "reset_factor": 0.5,
+  "passed": true,
+  "bound": 0.06905049260385632,
+  "same_as_stage5a": true
+ }
+}
