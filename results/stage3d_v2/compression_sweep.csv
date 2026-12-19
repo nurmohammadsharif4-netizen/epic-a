@@ -1,0 +1,10 @@
+slots per sample,policy,worst speed bin BLER,worst area BLER,goodput
+20,OLLA-speed-rule,0.0149,0.0149,11.67
+20,EPIC (flat),0.0079,0.0068,11.28
+20,EPIC (area hint),0.0079,0.0068,11.28
+50,OLLA-speed-rule,0.0146,0.0146,11.59
+50,EPIC (flat),0.0076,0.0065,11.21
+50,EPIC (area hint),0.0076,0.0065,11.21
+200,OLLA-speed-rule,0.0142,0.0141,11.61
+200,EPIC (flat),0.0072,0.0059,11.2
+200,EPIC (area hint),0.0072,0.0059,11.2

@@ -1,0 +1,13 @@
+GNSS error (m),policy,worst group BLER,goodput
+5,EPIC (speed hint),0.0078,16.48
+5,EPIC (speed hint + RT map),0.0078,16.49
+5,"EPIC (speed hint + RT map, untempered)",0.0085,16.66
+5,EPIC (oracle profile),0.0086,16.68
+20,EPIC (speed hint),0.0078,16.48
+20,EPIC (speed hint + RT map),0.0078,16.49
+20,"EPIC (speed hint + RT map, untempered)",0.0094,16.64
+20,EPIC (oracle profile),0.0086,16.68
+50,EPIC (speed hint),0.0078,16.48
+50,EPIC (speed hint + RT map),0.0078,16.49
+50,"EPIC (speed hint + RT map, untempered)",0.0109,16.61
+50,EPIC (oracle profile),0.0086,16.68
