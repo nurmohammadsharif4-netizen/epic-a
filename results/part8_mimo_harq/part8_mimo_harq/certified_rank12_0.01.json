@@ -1,0 +1,8 @@
+{
+ "eta": 0.0025,
+ "robust_lam0": 0.0075,
+ "reset_factor": 0.8,
+ "passed": true,
+ "test_worst_bler": 0.00897050057210504,
+ "goodput": 13.319864194400001
+}

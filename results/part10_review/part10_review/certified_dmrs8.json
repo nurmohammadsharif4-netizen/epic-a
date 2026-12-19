@@ -1,0 +1,14 @@
+{
+ "0.1": {
+  "eta": 0.025,
+  "robust_lam0": 0.1,
+  "reset_factor": 0.5,
+  "passed": true
+ },
+ "0.01": {
+  "eta": 0.0025,
+  "robust_lam0": 0.01,
+  "reset_factor": 0.8,
+  "passed": true
+ }
+}
